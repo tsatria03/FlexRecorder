@@ -34,6 +34,6 @@ if (!directory_exists(preffsPath)) directory_create(preffsPath);
 if (!directory_exists(recordingsPath)) directory_create(recordingsPath);
 readpreffs();
 wait(500);
-mainmenu();
+recorder();
 }
 }

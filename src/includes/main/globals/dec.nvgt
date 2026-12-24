@@ -1,6 +1,6 @@
-bool is_recording = false;
+// is_recording and has_recording are now provided as globals by the up-to-date recording.nvgt
+// dep, so they are no longer declared here (keeping them would be a duplicate-declaration error).
 bool is_paused = false;
-bool has_recording = false;
 
 uint audio_channel = 2;
 uint audio_samplerate = 44100;
@@ -10,7 +10,6 @@ string playdev="Default";
 string recdev="Default";
 string preffsPath = "data/preffs/";
 string recordingsPath = "data/recordings/";
-string version="1.0";
 
 audio_form form;
 instance appstence("fr");
