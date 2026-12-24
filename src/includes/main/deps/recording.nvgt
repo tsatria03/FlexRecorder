@@ -1,3 +1,6 @@
+bool is_recording = false;
+bool has_recording = false;
+
 class recording
 {
     microphone@ mic;
