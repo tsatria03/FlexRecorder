@@ -1,5 +1,6 @@
 ####These are the things that need to be finished for future versions of the app.
 
+****Unfinished. Add the ability to capture independent applications with customizable audio sources.
 ****Unfinished. Make it so you can stack effects on top of each other.
 ****Unfinished. Add a presets manager for the effects tab.
 
